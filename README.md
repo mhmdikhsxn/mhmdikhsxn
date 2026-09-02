@@ -7,7 +7,7 @@
 <div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=mhmdikhsxn.mhmdikhsxn&left_color=darkorange&right_color=dimgrey&left_text=Look%20at%20me" />
   <img src="https://wakatime.com/badge/user/018b5cb5-fb66-4092-8e09-034dd5b8f706.svg" />
-</div>q
+</div>
 
 <br/>
 
