@@ -28,6 +28,9 @@
     <a href="https://instagram.com/mhmdikhsxn" target="_blank">
       <img src="https://img.shields.io/badge/Instagram-12100E?logo=instagram&logoColor=white" alt="Instagram" />
     </a>
+    <a href="https://linkedin/in/mhmdikhsxn" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-12100E?logo=gmail&logoColor=white" alt="LinkedIn" />
+    </a>
     <a href="mailto:mhmdikhsn.id@gmail.com" target="_blank">
       <img src="https://img.shields.io/badge/Gmail-12100E?logo=gmail&logoColor=white" alt="Gmail" />
     </a>
