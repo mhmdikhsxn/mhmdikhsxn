@@ -7,7 +7,7 @@
 <div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=mhmdikhsxn.mhmdikhsxn&left_color=darkorange&right_color=dimgrey&left_text=Look%20at%20me" />
   <img src="https://wakatime.com/badge/user/018b5cb5-fb66-4092-8e09-034dd5b8f706.svg" />
-</div>
+</div>q
 
 <br/>
 
@@ -26,10 +26,10 @@
 
   <div align="center">
     <a href="https://instagram.com/mhmdikhsxn" target="_blank">
-      <img src="https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white" alt="Instagram" />
+      <img src="https://img.shields.io/badge/Instagram-12100E?logo=instagram&logoColor=white" alt="Instagram" />
     </a>
     <a href="mailto:mhmdikhsn.id@gmail.com" target="_blank">
-      <img src="https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white" alt="Gmail" />
+      <img src="https://img.shields.io/badge/Gmail-12100E?logo=gmail&logoColor=white" alt="Gmail" />
     </a>
     <a href="https://medium.com/@mhmdikhsxn" target="_blank">
       <img src="https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white" alt="Medium" />
@@ -54,7 +54,7 @@
   <br/><br/>
 
   <!-- Backend & DB -->
-  <img src="https://skillicons.dev/icons?i=deno,bun,nodejs,express,laravel,postgres,mysql,sqlite,mongo,supabase,prisma&perline=14" alt="Backend" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,postgres,mysql,mongo,supabase,prisma&perline=14" alt="Backend" />
   <br/><br/>
 
   <!-- Tools -->
