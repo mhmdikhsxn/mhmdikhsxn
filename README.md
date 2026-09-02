@@ -24,18 +24,18 @@
     </b>
   </p>
 
- <div align="center">
+  <div align="center">
     <a href="https://instagram.com/mhmdikhsxn" target="_blank">
-      <img src="https://img.shields.io/badge/Instagram-ffffff?style=flat&logo=instagram&logoColor=000000&gradient=top" alt="Instagram" />
+      <img src="https://img.shields.io/badge/Instagram-000000?style=flat&logo=instagram&logoColor=white" alt="Instagram" />
     </a>
     <a href="https://linkedin.com/in/mhmdikhsxn" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-ffffff?style=flat&logo=linkedin&logoColor=000000&gradient=top" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/LinkedIn-000000?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:mhmdikhsn.id@gmail.com" target="_blank">
-      <img src="https://img.shields.io/badge/Gmail-ffffff?style=flat&logo=gmail&logoColor=000000&gradient=top" alt="Gmail" />
+      <img src="https://img.shields.io/badge/Gmail-000000?style=flat&logo=gmail&logoColor=white" alt="Gmail" />
     </a>
     <a href="https://medium.com/@mhmdikhsxn" target="_blank">
-      <img src="https://img.shields.io/badge/Medium-ffffff?style=flat&logo=medium&logoColor=000000&gradient=top" alt="Medium" />
+      <img src="https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white" alt="Medium" />
     </a>
   </div>
 </div>
