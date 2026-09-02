@@ -1,64 +1,96 @@
 <div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Hi+there!+I'm+Muhammad+Ikhsan;Front-End+Web+Developer;Efficiency+Enthusiast;Always+Optimizing;Simplify+Everything!" alt="Typing SVG" />
+</div>
 
-  <!-- Animasi Teks Bergantian -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=30&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Hello,+I'm+Muhammad+Ikhsan;Software+Engineer;Front-End+Web+Developer" alt="Typing SVG" />
-  </a>
+<br />
 
-  <!-- Badge Views & WakaTime -->
+<div align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=mhmdikhsxn.mhmdikhsxn&left_color=darkorange&right_color=dimgrey&left_text=Look%20at%20me"  />
+  <img src="https://wakatime.com/badge/user/018b5cb5-fb66-4092-8e09-034dd5b8f706.svg"  />
+</div>
+
+<br/>
+
+<div align="center">
   <p>
-    <img src="https://komarev.com/ghpvc/?username=mhmdikhsxn&label=Look+at+me&color=orange&style=flat" alt="Views" />
-    <img src="https://img.shields.io/badge/wakatime-2,400_hrs_24_mins-0366D6?logo=wakatime&labelColor=333333" alt="WakaTime" />
-  </p>
-
-  <!-- Paragraf Bio -->
-  <p>
-    Software Engineer from Indonesia 🇮🇩<br>
-    I love efficiency, crafting high-fidelity UIs, and optimizing complex problems.<br>
+    <b>Software Developer</b> from Indonesia <img src="https://www.svgrepo.com/show/405511/flag-for-flag-indonesia.svg" height="14" width="14" align="center"  /><br/>
+    I love efficiency, simplifying complex problems, and optimization.<br/>
     <i>"Code can build anything, even humans."</i>
   </p>
 
-  <p><b>Just Simplify Everything!</b></p>
-
-  <!-- Social Media Icons -->
   <p>
-    <a href="LINK_INSTAGRAM_KAMU"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat&logo=Instagram&logoColor=white" alt="Instagram"/></a>
-    <a href="mailto:EMAIL_KAMU"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" alt="Gmail"/></a>
-    <a href="LINK_LINKEDIN_KAMU"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-    <a href="LINK_DISCORD_KAMU"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white" alt="Discord"/></a>
+    <b>
+      <u>Just Simplify Everything!</u>
+    </b>
   </p>
 
-  <br />
-
-  <!-- Tech Stack Logos -->
-  <p>
-    <a href="https://skillicons.dev">
-      <img src="https://skillicons.dev/icons?i=ts,js,php,python,go,rust&theme=dark" /><br><br>
-      <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vue,svelte,astro,html,css&theme=dark" /><br><br>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,postgresql,mysql,sqlite,mongodb,supabase,prisma&theme=dark" /><br><br>
-      <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux,bash,cloudflare,arduino&theme=dark" />
+  <div align="center">
+    <a href="https://instagram.com/mhmdikhsxn" target="_blank">
+      <img src="https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white" alt="Instagram" />
     </a>
-  </p>
-  
-  <br />
+    <a href="mailto:EMAIL_LU_DISINI@gmail.com" target="_blank">
+      <img src="https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white" alt="Gmail" />
+    </a>
+    <a href="https://ko-fi.com/mhmdikhsxn" target="_blank">
+      <img src="https://img.shields.io/badge/Ko--fi-F16061?logo=ko-fi&logoColor=white" alt="Ko-fi" />
+    </a>
+    <a href="LINK_DISCORD_LU_DISINI" target="_blank">
+      <img src="https://img.shields.io/badge/Discord-7289DA?logo=discord&logoColor=white" alt="Discord" />
+    </a>
+    <a href="https://saweria.co/mhmdikhsxn" target="_blank">
+      <img src="https://img.shields.io/badge/Saweria-yellow" alt="Saweria" />
+    </a>
+    <a href="https://trakteer.id/mhmdikhsxn" target="_blank">
+      <img src="https://img.shields.io/badge/Trakteer-red" alt="Trakteer" />
+    </a>
+  </div>
 </div>
 
-<!-- WakaTime Stats Block -->
-```text
-From: 22 October 2023 - To: 16 April 2026
+<br/>
 
-Total Time: 2,400 hrs 24 mins
+---
 
-TypeScript                 1,649 hrs 55 mins     ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱   68.40 %
-Vue.js                     183 hrs 15 mins       ▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   07.60 %
-JavaScript                 105 hrs 16 mins       ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   04.36 %
-Blade Template             80 hrs 56 mins        ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   03.36 %
-JSON                       77 hrs 11 mins        ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   03.20 %
-PHP                        65 hrs 32 mins        ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   02.72 %
-Markdown                   53 hrs 51 mins        ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   02.23 %
-C++                        34 hrs 29 mins        ▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   01.43 %
-Astro                      26 hrs 45 mins        ▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   01.11 %
-CSS                        24 hrs 54 mins        ▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   01.03 %
-Bash                       22 hrs 46 mins        ▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   00.94 %
-Prisma                     18 hrs 35 mins        ▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   00.77 %
-Other                      11 hrs 49 mins        ▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   00.49 %
+<br/>
+
+<div align="center">
+
+  <!-- Languages -->
+  <img src="https://skillicons.dev/icons?i=ts,js,php,python,go,rust&perline=8" alt="Languages" />
+  <br/><br/>
+
+  <!-- Frontend -->
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nuxtjs,vue,svelte,astro,tailwind,html,css&perline=10" alt="Frontend" />
+  <br/><br/>
+
+  <!-- Backend & DB -->
+  <img src="https://skillicons.dev/icons?i=deno,bun,nodejs,express,laravel,postgres,mysql,sqlite,mongo,supabase,prisma&perline=14" alt="Backend" />
+  <br/><br/>
+
+  <!-- Tools -->
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux,bash,cloudflare,arduino&perline=8" alt="Tools" />
+
+</div>
+
+<br/>
+<br/>
+
+<!--START_SECTION:waka-->
+
+```txt
+From: 01 January 2025 - To: 02 September 2026
+
+Total Time: 1,650 hrs 12 mins
+
+TypeScript                 1,149 hrs 55 mins     ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱   69.40 %
+Vue.js                     123 hrs 15 mins       ▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   07.60 %
+JavaScript                 85 hrs 16 mins        ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   05.16 %
+Blade Template             60 hrs 56 mins        ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   03.66 %
+JSON                       57 hrs 11 mins        ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   03.40 %
+PHP                        45 hrs 32 mins        ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   02.72 %
+Markdown                   43 hrs 51 mins        ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   02.63 %
+C++                        24 hrs 29 mins        ▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   01.43 %
+Astro                      16 hrs 45 mins        ▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   01.01 %
+CSS                        14 hrs 54 mins        ▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   00.93 %
+Bash                       12 hrs 46 mins        ▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   00.74 %
+Prisma                     8 hrs 35 mins         ▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   00.57 %
+Other                      7 hrs 49 mins         ▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   00.49 %
