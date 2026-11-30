@@ -1,7 +1,5 @@
 <div align="left">
 
-# Muhammad Ikhsan
-
 <a href="https://sxnstudio.xyz">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=10B981&vCenter=true&width=600&lines=Fullstack+Software+%26+Web3+Developer;Building+Non-Custodial+Smart+Contracts;Shipping+Scalable+Edge+%26+Web+Apps" alt="Typing SVG" />
 </a>
